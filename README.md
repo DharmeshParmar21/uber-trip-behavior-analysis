@@ -1,7 +1,5 @@
 # 🚕 Uber Trip Behavior Analysis
 
-![Uber Themed Banner](Uber_Theme_1.png)
-
 ## 📑 Table of Contents
 - 📘 [Project Overview](#project-overview)
 - 📁 [Files Included](#files-included)
@@ -66,3 +64,6 @@ This project analyzes Uber trip data from 2016 to understand rider behavior, tri
 **Dharmesh Parmar**  
 Data Analyst | SQL | Excel | Power BI | Python  
 📧 **Dhparmar@gmail.com**
+
+
+![Uber Themed Banner](https://github.com/DharmeshParmar21/uber-trip-behavior-analysis/blob/main/Uber_Theme_1.jpg)
